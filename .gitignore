@@ -1,0 +1,33 @@
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# LangGraph and local runtime state
+.langgraph_api/
+.runtime/
+*.log
+
+# Local service data
+data/qdrant/
+data/qdrant_server/
+data/redis/
+*.aof
+*.rdb
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

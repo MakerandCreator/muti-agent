@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+.venv
+__pycache__
+*.pyc
+*.log
+.runtime
+.langgraph_api
+.idea
+.vscode
+data/qdrant
+data/qdrant_server
+data/redis
